@@ -1,9 +1,7 @@
-# The Anti "Yogi" website
+# Mayuri Bhandari / The Anti "Yogi" website
 
-Website for Mayuri Bhandari's solo show, *The Anti "Yogi": Liberation, not Lululemon*.
+Multi-page static site, published by Netlify from the `main` branch to https://mayuribhandari.com
 
-- `index.html`: the whole site (single page)
-- `assets/img/`: photos
-- `assets/the-anti-yogi-industry-kit-2026.pdf`: Industry Kit
-
-Hosted on Netlify: https://the-anti-yogi.netlify.app
+- `index.html` home · `about.html` · `press.html` · `book-the-show.html` · `support.html` · `workshops.html` · `contact.html`
+- `css/styles.css` shared styles · `js/site.js` shared script (edit tour dates, contact email and reel video IDs at the top)
+- `assets/img/` photos · `assets/the-anti-yogi-industry-kit-2026.pdf` Industry Kit

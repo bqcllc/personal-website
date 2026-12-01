@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book the Show | The Anti “Yogi” | Mayuri Bhandari</title>
+<meta name="description" content="Bring The Anti “Yogi” to your stage: upcoming shows and tickets, tech at a glance, what's needed, sponsors, talkbacks, workshops and the booking inquiry form.">
+<meta property="og:title" content="Book the Show | The Anti “Yogi” | Mayuri Bhandari">
+<meta property="og:description" content="Bring The Anti “Yogi” to your stage: upcoming shows and tickets, tech at a glance, what's needed, sponsors, talkbacks, workshops and the booking inquiry form.">
+<meta property="og:image" content="assets/img/key-art.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0a10'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23f5b51a'%3EMB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400;1,9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="no-js page-book">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand" aria-label="The Anti Yogi, home">The Anti <span>“Yogi”</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="about.html">About Mayuri</a></li>
+      <li><a href="book-the-show.html" aria-current="page">Book the Show</a></li>
+      <li><a href="press.html">Press</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="mobile-social"><a href="https://www.instagram.com/theantiyogishow" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.imdb.com/name/nm7930664/" target="_blank" rel="noopener">IMDb ↗</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-social"><a href="https://www.instagram.com/theantiyogishow" target="_blank" rel="noopener" aria-label="Instagram: @theantiyogishow"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="imdb" href="https://www.imdb.com/name/nm7930664/" target="_blank" rel="noopener" aria-label="IMDb"><svg viewBox="0 0 48 24" aria-hidden="true"><rect x="1" y="1" width="46" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><text x="24" y="16.6" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="11" fill="currentColor">IMDb</text></svg></a></div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="page-hero" aria-labelledby="pres-title">
+  <img class="bg" src="assets/img/dance-red-wide.jpg" alt="" fetchpriority="high" style="object-position:70% 40%">
+  <div class="shade" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="copy">
+      <span class="eyebrow">For presenters, producers &amp; audiences</span>
+      <h1 id="pres-title">Bring the revolution <em>to your stage.</em></h1>
+      <p class="lede">A proven sell-out with a company of two, a flexible footprint and audiences that cross generations and communities. Built to tour.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#inquire">Start a booking inquiry</a>
+        <a class="btn btn-ghost" href="#tickets">Book tickets</a>
+        <a class="btn btn-ghost" href="assets/the-anti-yogi-industry-kit-2026.pdf" target="_blank" rel="noopener">Industry Kit (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TICKETS ============ -->
+<section class="section tickets" id="tickets" aria-labelledby="tickets-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Upcoming shows</span>
+      <h2 class="h2 reveal" id="tickets-title">Book your <em>seat.</em></h2>
+    </div>
+
+    <!-- Upcoming performances render here from the SHOWS list in js/site.js -->
+    <div class="shows" id="showList"></div>
+
+    <div class="empty-run" id="emptyRun">
+      <div class="empty-card reveal">
+        <h3>The next run is being booked now</h3>
+        <p>Every run so far has sold out, so the best way to get a seat is to hear first. Join the ticket alert list and tell us where you are. Enough demand in a city helps us bring the show there.</p>
+        <form data-subject="Ticket alert sign-up" novalidate>
+          <div class="row2">
+            <label>Name<input name="Name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="Email" autocomplete="email" required></label>
+          </div>
+          <div class="row2">
+            <label>Your city<input name="City" placeholder="e.g. New York, Toronto, Mumbai" required></label>
+            <label>I'm interested in
+              <select name="Interest">
+                <option>Tickets for myself</option>
+                <option>A group booking (10+)</option>
+                <option>A student or school group</option>
+                <option>A private or corporate performance</option>
+              </select>
+            </label>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+            <button class="btn btn-primary" type="submit">Notify me</button>
+            <p class="form-note">Opens your email app with your details filled in.</p>
+          </div>
+          <div class="form-ok" role="status"></div>
+        </form>
+      </div>
+      <div class="tix-photo reveal">
+        <img loading="lazy" src="assets/img/leap.jpg" alt="Mayuri leaping mid-air in a red skirt">
+        <p class="cap">“I can see this play over and over again.”<br><span style="font-size:14px;font-style:normal;opacity:.8">Discover Hollywood</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHO IT'S FOR ============ -->
+<section class="section" aria-labelledby="venues-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Who presents it</span>
+      <h2 class="h2 reveal" id="venues-title">Made for <em>your stage.</em></h2>
+    </div>
+    <div class="venues">
+      <div class="venue-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
+        <h4>Regional theatres</h4><p>Main stages, second stages and black boxes. Ideal at 150 to 200 seats and adaptable to smaller and larger houses.</p>
+      </div>
+      <div class="venue-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
+        <h4>Universities</h4><p>Performed at Loyola Marymount University twice. Pairs with curricula in theatre, dance, South Asian studies, religion and social justice.</p>
+      </div>
+      <div class="venue-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg></div>
+        <h4>Festivals</h4><p>Award winner at Hollywood Fringe and Edinburgh Fringe, with sold-out festival runs in LA, Arcata, Rotterdam and Scotland.</p>
+      </div>
+      <div class="venue-card reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="3"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/></svg></div>
+        <h4>Cultural &amp; wellness</h4><p>South Asian cultural centres, yoga and wellness conferences, activist and community gatherings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section alt" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2 reveal" id="how-title">From “we want this here” to <em>opening night.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h4>Gather your team</h4><p>A venue (or venue idea), a local host or presenter, and if possible a sponsor or two. You don't need everything sorted. Start the conversation.</p></div>
+      <div class="step reveal"><h4>Send an inquiry</h4><p>Use the <a href="#inquire">form below</a> with your city, dates, venue and capacity. We reply with the full rider, fee and availability.</p></div>
+      <div class="step reveal"><h4>Confirm &amp; partner</h4><p>We sign an agreement, line up sponsors and connect with local community partners for your area.</p></div>
+      <div class="step reveal"><h4>Show time</h4><p>We co-promote to our audience, arrive for tech, perform, and can add a talkback or workshop.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH + WHAT'S NEEDED ============ -->
+<section class="section" id="tech" aria-labelledby="tech-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Read this before contacting us</span>
+      <h2 class="h2 reveal" id="tech-title">Tech at a <em>glance.</em></h2>
+    </div>
+    <div class="tech" style="margin-top:0">
+      <div class="reveal">
+        <dl class="spec">
+          <div><dt>Company</dt><dd>2 touring artists</dd></div>
+          <div><dt>Running time</dt><dd>65 min, no interval</dd></div>
+          <div><dt>Stage</dt><dd>7m × 5m minimum; arc or side seating welcome</dd></div>
+          <div><dt>Capacity</dt><dd>150 to 200 ideal; flexible</dd></div>
+          <div><dt>Schedule</dt><dd>1 tech/dress day before opening</dd></div>
+          <div><dt>Crew</dt><dd>Stage manager for tech and shows</dd></div>
+          <div><dt>A/V</dt><dd>Projector, QLab, 3 mics + 4-ch mixer</dd></div>
+          <div><dt>Set</dt><dd>Drama box, 2 black platforms, small table</dd></div>
+        </dl>
+        <p class="muted" style="font-size:14px;margin-top:14px">Full technical rider, logistics and fee structure are in the Industry Kit.</p>
+      </div>
+      <div class="reveal">
+        <h3 class="eyebrow" style="margin-bottom:16px">What's needed from you</h3>
+        <ul class="addons">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><div><b>Space</b><span>A clear, level performance area (7m × 5m minimum), a dance-safe floor for barefoot movement, and a private dressing area near the stage.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><div><b>Lighting, sound &amp; crew</b><span>A general wash, projector, QLab playback, 3 mics and a 4-channel mixer, plus a stage manager for tech and shows.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><div><b>Time</b><span>One tech/dress day before opening. Optional 20 to 30 minute talkback after the show.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><div><b>Travel &amp; hospitality</b><span>Travel and lodging for 2 touring artists, ground transport, and plant-based meals.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><div><b>Sponsors</b><span>Most stops are made possible by local sponsors. Bring one in, or we'll help you find values-aligned partners.</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="needs-sponsor reveal">
+      <div><b>Every stop needs sponsors</b><span>Ethical studios, sustainable brands, foundations and individuals underwrite each city.</span></div>
+      <a class="btn btn-primary" href="support.html#sponsor">See sponsor tiers</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNDING YOUR STOP ============ -->
+<section class="section alt" aria-labelledby="fund-title">
+  <div class="wrap split2">
+    <div>
+      <span class="eyebrow">Paying for it</span>
+      <h2 class="h2 reveal" id="fund-title" style="margin-top:18px">Funding <em>your stop.</em></h2>
+      <p class="lede reveal" style="margin-top:22px;color:var(--bone-dim)">Most tour stops are made possible by a mix of these. We're happy to help you put the pieces together.</p>
+      <p class="reveal" style="color:var(--bone-dim)">The most common question we get: <em>“I love this, but I'm not a venue. Can I still bring it?”</em> <strong style="color:var(--bone)">Yes.</strong> Many stops start with one person, a studio owner, a professor or a community organizer, who connects a venue with a sponsor.</p>
+    </div>
+    <div class="grid">
+      <div class="card reveal"><h4>Presenter fee</h4><p>A venue, festival or university books the show for a flat fee or a fee plus ticket split. Fees are in the Industry Kit or on request.</p></div>
+      <div class="card accent reveal"><h4>Local sponsorship</h4><p>Values-aligned businesses (ethical studios, sustainable brands, co-ops, wellness collectives) underwrite the stop in exchange for recognition. <a href="support.html#sponsor">See sponsor tiers →</a></p></div>
+      <div class="card reveal"><h4>Grants &amp; community funds</h4><p>Arts councils, cultural grants, campus programming and DEI budgets often cover a performance plus workshop.</p></div>
+      <div class="card reveal"><h4>Ticket sales</h4><p>We co-promote to our 375K+ followers to help fill the house.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADD-ONS ============ -->
+<section class="section" aria-labelledby="addons-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Make it a residency</span>
+      <h2 class="h2 reveal" id="addons-title">Talkbacks &amp; <em>workshops.</em></h2>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><h4>Post-show talkback</h4><p>A conversation with Mayuri and Neel on yoga, identity and decolonization, with local community partners.</p></div>
+      <div class="card reveal"><h4>Yoga ethics workshop</h4><p>Led by a university yoga professor: the roots, philosophy and ethics of the practice beyond the poses.</p></div>
+      <div class="card reveal"><h4>Movement &amp; storytelling</h4><p>Dance and embodied storytelling for students, performers and community groups.</p></div>
+    </div>
+    <p style="margin-top:24px"><a class="link-arrow" href="workshops.html">See all workshops →</a></p>
+  </div>
+</section>
+
+<!-- ============ NEXT STAGE ============ -->
+<section class="section" style="padding-top:0" aria-label="What's next">
+  <div class="wrap">
+    <div class="next" style="margin-top:0">
+      <div class="next-card tour reveal">
+        <span class="eyebrow">Next stage · Touring</span>
+        <h4>US national &amp; international tour</h4>
+        <p>Interest and offers from 20+ major cities worldwide. The goal: expand the scale of the production with richer multimedia and a more robust sonic experience, with a scalable design for sustainable touring.</p>
+        <div class="cities"><span>New York</span><span>Toronto</span><span>Berlin</span><span>Amsterdam</span><span>Sydney</span><span>Mumbai</span><span>Birmingham</span><span>Manchester</span><span>Glasgow</span><span>Dublin</span></div>
+      </div>
+      <div class="next-card screen reveal">
+        <span class="eyebrow">Next stage · Screen</span>
+        <h4>Episodic series in development</h4>
+        <p>Think <em>Fleabag</em> meets <em>Ramy</em>, with echoes of <em>I May Destroy You</em>: spiritual, visceral and unflinchingly original.</p>
+        <p>Told through the authentic lens of a Marwari Jain Indian-American woman, a perspective rarely seen in Western media, made for Western audiences.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="section alt" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The company</span>
+      <h2 class="h2 reveal" id="team-title">The <em>team.</em></h2>
+    </div>
+    <div class="team">
+      <article class="member reveal">
+        <img loading="lazy" src="assets/img/neel-agrawal.jpg" alt="Neel Agrawal playing tabla">
+        <h4>Neel Agrawal</h4><div class="role">Live Percussionist &amp; Composer</div>
+        <p>Has performed with L. Shankar, Lord Huron and Young the Giant. Two-time Percussive Arts Society award winner, former Harvard Library Innovation Lab fellow and Director of Percussion at the LA International Music and Arts Academy.</p>
+        <a href="https://www.neelagrawal.com/" target="_blank" rel="noopener">neelagrawal.com ↗</a>
+      </article>
+      <article class="member reveal">
+        <img loading="lazy" src="assets/img/dlo.jpg" alt="D'Lo in a blue blazer and cap">
+        <h4>D'Lo</h4><div class="role">Co-Director</div>
+        <p>Queer/trans Ilangai Tamil-American actor, writer and comic. Screen credits include Transparent, Sense8, Mr. Robot and Bros. Senior Civic Media Fellow at USC Annenberg.</p>
+        <a href="http://dlocokid.com" target="_blank" rel="noopener">dlocokid.com ↗</a>
+      </article>
+      <article class="member reveal">
+        <img loading="lazy" src="assets/img/shyamala-moorty.jpg" alt="Shyamala Moorty smiling">
+        <h4>Shyamala Moorty</h4><div class="role">Co-Director &amp; Co-Dramaturg</div>
+        <p>Award-winning director, choreographer and dramaturg, called a “tour de force” by the LA Times. Founding member of Post Natyam Collective; teaches at Cal State Long Beach.</p>
+        <a href="https://www.shyamalamoorty.com" target="_blank" rel="noopener">shyamalamoorty.com ↗</a>
+      </article>
+      <article class="member reveal">
+        <img loading="lazy" src="assets/img/syona-varty.jpg" alt="Syona Varty smiling">
+        <h4>Syona Varty</h4><div class="role">Associate Producer</div>
+        <p>LA-based director, actor and producer raised in Belgium. NYU Tisch graduate and founder of Imaginarium Theatre Company, with 40+ original, diverse-led works produced.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h2 reveal" id="faq-title">Questions we get <em>every day.</em></h2>
+    </div>
+    <div class="faq">
+      <details open><summary>How do I bring the show to my city?</summary><div class="answer">Fill out the <a href="#inquire">booking inquiry form</a> with your city, venue ideas, preferred dates and audience size. You don't need a venue confirmed first. We'll send the Industry Kit and help you figure out the rest.</div></details>
+      <details><summary>How much does it cost?</summary><div class="answer">Fees depend on venue size, location, travel and add-ons like workshops. The fee structure is in the <a href="assets/the-anti-yogi-industry-kit-2026.pdf" target="_blank" rel="noopener">Industry Kit</a>. We work with flat fees, ticket splits and sponsor-funded models.</div></details>
+      <details><summary>What kind of venue works?</summary><div class="answer">Black box theatres, proscenium stages, university theatres, festivals, studios and community centres. We need a 7m × 5m playing area, basic lights, sound and projection, and ideally 150 to 200 seats. See <a href="#tech">tech at a glance</a>.</div></details>
+      <details><summary>Can a sponsor pay for the show instead of the venue?</summary><div class="answer">Yes. Many stops are fully or partly sponsor-funded. We look for sponsors whose ethical and sustainable values match the show's. See <a href="support.html#sponsor">sponsor tiers</a>, or tell us about a sponsor you have in mind on the form.</div></details>
+      <details><summary>How far in advance should we book?</summary><div class="answer">Ideally <span class="todo">[3 to 6 months]</span> ahead, so there's time for sponsorship, community partnership and promotion. Reach out even if your timeline is shorter.</div></details>
+      <details><summary>Who is the show for?</summary><div class="answer">Anyone who has practiced yoga, taught it, sold it, or rolled their eyes at it. Recommended for ages 14+. You don't have to know anything about yoga to see it.</div></details>
+      <details><summary>Can we add a talkback or workshop?</summary><div class="answer">Yes. Post-show talkbacks, yoga ethics workshops and movement and storytelling classes can be added to any booking. <a href="workshops.html">See workshops</a>.</div></details>
+      <details><summary>Do you help with promotion?</summary><div class="answer">Yes. We share every tour stop with our 375K+ followers and provide photos, the trailer, press quotes and copy.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING FORM ============ -->
+<section class="section" id="inquire" style="padding-top:0" aria-labelledby="inq-title">
+  <div class="wrap">
+    <div class="booking reveal" style="margin-top:0">
+      <div>
+        <span class="eyebrow" style="color:var(--vermilion)">Booking inquiry</span>
+        <h2 class="h2" id="inq-title" style="margin-top:14px">Let's talk <em>dates.</em></h2>
+        <p style="margin-top:18px">Tell us about your venue or festival and the window you have in mind. We'll come back with availability, fees and the full rider.</p>
+        <a class="kit-link" href="assets/the-anti-yogi-industry-kit-2026.pdf" target="_blank" rel="noopener">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
+          <span><b>Download the Industry Kit</b><span>Press, history, fees, logistics &amp; tech rider (PDF)</span></span>
+        </a>
+      </div>
+      <form data-subject="Booking inquiry: The Anti Yogi" novalidate>
+        <div class="row2">
+          <label>Your name<input name="Name" autocomplete="name" required></label>
+          <label>Email<input type="email" name="Email" autocomplete="email" required></label>
+        </div>
+        <div class="row2">
+          <label>Organization / venue<input name="Organization"></label>
+          <label>City &amp; country<input name="Location" required></label>
+        </div>
+        <div class="row2">
+          <label>You are a…
+            <select name="Presenter type">
+              <option>Regional / producing theatre</option>
+              <option>Festival</option>
+              <option>University or college</option>
+              <option>Yoga or dance studio</option>
+              <option>Cultural centre or community org</option>
+              <option>Sponsor</option>
+              <option>Fan / individual</option>
+            </select>
+          </label>
+          <label>Seating capacity<input name="Capacity" inputmode="numeric" placeholder="e.g. 180"></label>
+        </div>
+        <div class="row2">
+          <label>Preferred dates<input name="Dates" placeholder="e.g. Spring 2027"></label>
+          <label>Funding
+            <select name="Funding">
+              <option>Presenter / venue budget</option>
+              <option>Have a sponsor in mind</option>
+              <option>Applying for grants</option>
+              <option>Not sure, need guidance</option>
+            </select>
+          </label>
+        </div>
+        <label>Add-ons
+          <select name="Add-ons">
+            <option>Just the show</option>
+            <option>Show + post-show talkback</option>
+            <option>Show + workshop</option>
+            <option>Full residency (show + talkback + workshops)</option>
+          </select>
+        </label>
+        <label>Anything else?<textarea name="Message" placeholder="Your audiences, potential sponsors, questions…"></textarea></label>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+          <button class="btn btn-red" type="submit">Send inquiry</button>
+          <p class="form-note">Opens your email app, addressed to the company.</p>
+        </div>
+        <div class="form-ok" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="brand">Mayuri <span>Bhandari</span></a>
+        <p>Actor · Performer · Storyteller · Artivist. Creator of <em>The Anti “Yogi”: Liberation, not Lululemon</em>, the first in a series of three solo works.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Mayuri</a></li><li><a href="book-the-show.html">Book the Show</a></li><li><a href="press.html">Press</a></li><li><a href="support.html">Support</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:theantiyogishow@gmail.com">Email</a></li>
+          <li><a href="https://www.instagram.com/theantiyogishow" target="_blank" rel="noopener">Instagram: show</a></li>
+          <li><a href="https://www.instagram.com/mayuribhandariofficial/" target="_blank" rel="noopener">Instagram: Mayuri</a></li>
+          <li><a href="https://www.tiktok.com/@mayuribhandariofficial" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.youtube.com/@BollywoodOnIce" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.imdb.com/name/nm7930664/" target="_blank" rel="noopener">IMDb</a></li>
+          <li><a href="https://mayuribhandari-shop.fourthwall.com/" target="_blank" rel="noopener">Shop merch</a></li>
+          <li><a href="assets/the-anti-yogi-industry-kit-2026.pdf" target="_blank" rel="noopener">Industry Kit (PDF)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Be first to know</h4>
+        <p style="margin-top:0">Tour dates, Show 2 &amp; 3 announcements and new merch.</p>
+        <form class="newsletter" data-subject="Please add me to the mailing list" novalidate>
+          <input type="email" name="Email" placeholder="Your email" required aria-label="Your email">
+          <button class="btn btn-primary" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Mayuri Bhandari. All rights reserved.</span>
+      <span>We honor the Indigenous peoples of every land this work travels to.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="book-the-show.html" class="btn btn-primary">Book the Show</a>
+  <a href="support.html" class="btn btn-ghost">Support</a>
+</div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
