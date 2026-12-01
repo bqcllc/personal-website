@@ -893,3 +893,85 @@ body.light-top .nav{background:rgba(11,10,16,.94);border-color:var(--line)}
 .lt .callout .form-ok{color:var(--bone);background:rgba(245,181,26,.14);border-color:rgba(245,181,26,.4)}
 .lt .callout{color:var(--bone)}
 .feature .h2{font-size:clamp(40px,5vw,72px)}
+
+/* =========================================================
+   Dec 2026 round of changes
+   ========================================================= */
+
+/* nav: links sit to the right (not over the cover photo's head); bigger social icons */
+@media (min-width:1021px){.nav-links{margin-left:auto}}
+.nav-social a{width:44px;height:44px}
+.nav-social svg{width:25px;height:25px}
+.nav-social a.imdb svg{width:42px;height:21px}
+
+/* cover: laurels on the side, star reviews in the bottom-left corner, fading in and out */
+.hero-laurels{position:absolute;z-index:2;top:clamp(120px,17vh,170px);right:max(var(--gutter),calc((100vw - var(--wrap))/2 + var(--gutter)));display:flex;flex-direction:column;align-items:flex-end;gap:14px;pointer-events:none}
+.laurel-badge{display:flex;align-items:center;gap:6px;color:var(--saffron);animation:lau-cycle 11s ease-in-out infinite both}
+.laurel-badge:nth-child(2){animation-delay:.7s}
+.laurel-badge:nth-child(3){animation-delay:1.4s}
+.laurel-badge .br{width:24px;height:62px;flex:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.6))}
+.laurel-badge .br.r{transform:scaleX(-1)}
+.lb-text{text-align:center;width:170px;line-height:1.15;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+.lb-text small{display:block;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--saffron)}
+.lb-text b{display:block;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:17px;letter-spacing:.03em;color:var(--bone);margin:3px 0 2px}
+.lb-text span{display:block;font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--bone-dim)}
+@keyframes lau-cycle{0%{opacity:0;transform:translateX(18px)}9%{opacity:1;transform:none}78%{opacity:1;transform:none}90%,100%{opacity:0;transform:translateX(18px)}}
+
+.hero-reviews{position:absolute;z-index:2;bottom:clamp(28px,6vh,60px);left:max(var(--gutter),calc((100vw - var(--wrap))/2 + var(--gutter)));display:grid;pointer-events:none}
+.hr-item{grid-area:1/1;margin:0;display:flex;flex-direction:column;gap:4px;animation:rev-cycle 8s ease-in-out infinite both;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+.hr-item:nth-child(2){animation-delay:4s}
+.hr-item .stars{color:var(--saffron);font-size:24px;letter-spacing:.12em;line-height:1}
+.hr-item .src{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bone)}
+@keyframes rev-cycle{0%{opacity:0;transform:translateY(10px)}7%{opacity:1;transform:none}43%{opacity:1;transform:none}50%,100%{opacity:0;transform:translateY(-6px)}}
+
+@media (min-width:881px) and (max-width:1200px){.lb-text{width:150px}.lb-text b{font-size:15px}.laurel-badge .br{height:54px;width:21px}}
+@media (max-width:880px){
+  .hero-laurels{position:static;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 4px;padding:26px var(--gutter) 0}
+  .lb-text{width:132px}.lb-text b{font-size:14px}.laurel-badge .br{width:18px;height:48px}
+  .hero-reviews{position:static;padding:22px var(--gutter) 0;justify-items:center;text-align:center}
+  .hr-item{align-items:center}
+}
+@media (prefers-reduced-motion:reduce){
+  .laurel-badge,.hr-item{animation:none;opacity:1;transform:none}
+  .hr-item{grid-area:auto}
+  .hero-reviews{gap:12px}
+}
+
+/* two ways in: black & yellow to match the cover and awards bar */
+.ways{background:#000;color:var(--bone)}
+.ways .div-card{background:var(--ink-2);border:1.5px solid rgba(247,185,14,.55);color:var(--bone)}
+.ways .div-card .eyebrow{color:#F7B90E}
+.ways .div-card h3{color:var(--bone)}
+.ways .div-card h3 em{color:#F7B90E}
+.ways .div-card p{color:var(--bone-dim)}
+.ways .div-card .pill{background:transparent;border-color:#F7B90E;color:#F7B90E}
+.ways .div-card:hover .pill{background:#F7B90E;color:#000}
+.ways .div-card.show{background:#F7B90E;border-color:#F7B90E;color:#000}
+.ways .div-card.show .eyebrow,.ways .div-card.show h3,.ways .div-card.show h3 em{color:#000}
+.ways .div-card.show p{color:#2b2410}
+.ways .div-card.show .pill{border-color:#000;color:#000}
+.ways .div-card.show:hover .pill{background:#000;color:#F7B90E}
+
+/* the show: about-the-show beside the yoga photo, details, trailer underneath */
+.show-about{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,64px);align-items:center;margin-top:22px}
+.show-about .still img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.show-about .lede{font-size:clamp(22px,2.4vw,30px);line-height:1.3;color:var(--w-cream);margin-bottom:18px}
+.plum .facts{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16);margin-top:24px}
+.plum .fact{border-color:rgba(255,255,255,.12)}
+.plum .fact dt{color:rgba(248,241,231,.66)}
+.plum .fact dd{color:var(--w-cream)}
+.show-about .ps{margin-top:18px;font-family:var(--serif);font-style:italic;color:var(--w-gold)}
+.trailer-under{max-width:960px;margin:clamp(48px,6vw,80px) auto 0}
+@media (max-width:880px){.show-about{grid-template-columns:1fr}.show-about .still{max-width:460px}}
+
+/* Show 2 & 3: Website 3's callout, as it was */
+.w3-cta{background:var(--w-cream);padding:0 0 clamp(64px,9vw,120px)}
+.w3-callout{border-radius:22px;padding:clamp(32px,5vw,60px);background:radial-gradient(circle at 90% 10%,rgba(233,162,59,.5),transparent 45%),var(--w-terra);color:var(--w-white);display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.w3-callout h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.01em;color:var(--w-white);margin:0 0 .5em;text-transform:none}
+.w3-callout p{font-family:"Inter",system-ui,sans-serif;font-size:17px;line-height:1.65;color:rgba(255,253,249,.88);margin:0}
+.w3-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:flex-end}
+.w3-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-family:"Inter",system-ui,sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.w3-btn:hover{transform:translateY(-2px)}
+.w3-btn-dark{background:var(--w-ink);color:var(--w-cream)}
+.w3-btn-outline{border-color:currentColor;color:var(--w-white)}
+@media (max-width:800px){.w3-callout{grid-template-columns:1fr}.w3-btns{justify-content:flex-start}}

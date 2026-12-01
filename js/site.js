@@ -15,7 +15,7 @@ const SHOWS = [
 const CONTACT_EMAIL = "theantiyogishow@gmail.com";
 
 /* Reels: paste a YouTube video ID (the part after "v=") to show the video. */
-const REELS = { acting: "", entertainment: "" };
+const REELS = { acting: "kFirUpxQMh8", entertainment: "" };
 
 /* ========================================================= */
 
